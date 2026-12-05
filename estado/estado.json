@@ -10934,6 +10934,141 @@
    "ts": "2026-12-04T15:56:09+00:00",
    "url": "https://www.msn.com/es-es/noticias/otras/dipusevilla-sevilla-activa-facilita-a-15-familias-de-arahal-comprar-las-viviendas-donde-viven-de-alquiler/ar-AA2iMS60",
    "watch_id": "viviendas protegidas Sevilla promotora"
+  },
+  {
+   "detalle": "Ya no aparece en el listado (posible fin de comercializacion).",
+   "id": 730,
+   "lugares": "[\"Berrocal\"]",
+   "notificado": 0,
+   "provincias": "[\"Huelva\"]",
+   "relevante": 1,
+   "source_id": "landco",
+   "source_name": "LandCo (Grupo Santander)",
+   "tipo": "retirado",
+   "titulo": "Suelo Urbano C La Traviata S N Parc A 3 Manz 9 Fte Berrocal.Html 10",
+   "ts": "2026-12-05T16:19:59+00:00",
+   "url": "https://www.landco.es/terrenos/suelo-urbano-c-la-traviata-s-n-parc-a-3-manz-9-fte-berrocal.html-10",
+   "watch_id": "landco:suelos"
+  },
+  {
+   "detalle": "Ya no aparece en el listado (posible fin de comercializacion).",
+   "id": 731,
+   "lugares": "[\"Berrocal\"]",
+   "notificado": 0,
+   "provincias": "[\"Huelva\"]",
+   "relevante": 1,
+   "source_id": "landco",
+   "source_name": "LandCo (Grupo Santander)",
+   "tipo": "retirado",
+   "titulo": "Suelo Urbano C La Traviata S N Parc A 3 Manz 9 Fte Berrocal.Html 11",
+   "ts": "2026-12-05T16:19:59+00:00",
+   "url": "https://www.landco.es/terrenos/suelo-urbano-c-la-traviata-s-n-parc-a-3-manz-9-fte-berrocal.html-11",
+   "watch_id": "landco:suelos"
+  },
+  {
+   "detalle": "Ya no aparece en el listado (posible fin de comercializacion).",
+   "id": 732,
+   "lugares": "[\"Berrocal\"]",
+   "notificado": 0,
+   "provincias": "[\"Huelva\"]",
+   "relevante": 1,
+   "source_id": "landco",
+   "source_name": "LandCo (Grupo Santander)",
+   "tipo": "retirado",
+   "titulo": "Suelo Urbano C La Traviata S N Parc A 3 Manz 9 Fte Berrocal.Html 6",
+   "ts": "2026-12-05T16:19:59+00:00",
+   "url": "https://www.landco.es/terrenos/suelo-urbano-c-la-traviata-s-n-parc-a-3-manz-9-fte-berrocal.html-6",
+   "watch_id": "landco:suelos"
+  },
+  {
+   "detalle": "Ya no aparece en el listado (posible fin de comercializacion).",
+   "id": 733,
+   "lugares": "[\"Berrocal\"]",
+   "notificado": 0,
+   "provincias": "[\"Huelva\"]",
+   "relevante": 1,
+   "source_id": "landco",
+   "source_name": "LandCo (Grupo Santander)",
+   "tipo": "retirado",
+   "titulo": "Suelo Urbano C La Traviata S N Parc A 3 Manz 9 Fte Berrocal.Html 7",
+   "ts": "2026-12-05T16:19:59+00:00",
+   "url": "https://www.landco.es/terrenos/suelo-urbano-c-la-traviata-s-n-parc-a-3-manz-9-fte-berrocal.html-7",
+   "watch_id": "landco:suelos"
+  },
+  {
+   "detalle": "Ya no aparece en el listado (posible fin de comercializacion).",
+   "id": 734,
+   "lugares": "[\"Berrocal\"]",
+   "notificado": 0,
+   "provincias": "[\"Huelva\"]",
+   "relevante": 1,
+   "source_id": "landco",
+   "source_name": "LandCo (Grupo Santander)",
+   "tipo": "retirado",
+   "titulo": "Suelo Urbano C La Traviata S N Parc A 3 Manz 9 Fte Berrocal.Html 9",
+   "ts": "2026-12-05T16:19:59+00:00",
+   "url": "https://www.landco.es/terrenos/suelo-urbano-c-la-traviata-s-n-parc-a-3-manz-9-fte-berrocal.html-9",
+   "watch_id": "landco:suelos"
+  },
+  {
+   "detalle": "Promotora nacional con obra en Huelva capital y en Sevilla.",
+   "id": 735,
+   "lugares": "[]",
+   "notificado": 1,
+   "provincias": "[]",
+   "relevante": 0,
+   "source_id": "culmia",
+   "source_name": "Culmia",
+   "tipo": "nuevo",
+   "titulo": "En comercialización",
+   "ts": "2026-12-05T16:20:50+00:00",
+   "url": "https://www.culmia.com/es/promociones/estado-en-comercializacion/",
+   "watch_id": "culmia:promociones"
+  },
+  {
+   "detalle": "Promotora nacional con obra en Huelva capital y en Sevilla.",
+   "id": 736,
+   "lugares": "[]",
+   "notificado": 1,
+   "provincias": "[]",
+   "relevante": 0,
+   "source_id": "culmia",
+   "source_name": "Culmia",
+   "tipo": "nuevo",
+   "titulo": "Futuras",
+   "ts": "2026-12-05T16:20:51+00:00",
+   "url": "https://www.culmia.com/es/promociones/estado-futuras/",
+   "watch_id": "culmia:promociones"
+  },
+  {
+   "detalle": "Promotora nacional con obra en Huelva capital y en Sevilla.",
+   "id": 737,
+   "lugares": "[]",
+   "notificado": 1,
+   "provincias": "[]",
+   "relevante": 0,
+   "source_id": "culmia",
+   "source_name": "Culmia",
+   "tipo": "nuevo",
+   "titulo": "Vendidas",
+   "ts": "2026-12-05T16:20:53+00:00",
+   "url": "https://www.culmia.com/es/promociones/estado-vendidas/",
+   "watch_id": "culmia:promociones"
+  },
+  {
+   "detalle": "Promotora nacional con obra en Huelva capital y en Sevilla.",
+   "id": 738,
+   "lugares": "[]",
+   "notificado": 1,
+   "provincias": "[]",
+   "relevante": 0,
+   "source_id": "culmia",
+   "source_name": "Culmia",
+   "tipo": "nuevo",
+   "titulo": "Finca Mossara",
+   "ts": "2026-12-05T16:20:55+00:00",
+   "url": "https://www.culmia.com/es/promociones/finca-mossara-una-idea-culmia/",
+   "watch_id": "culmia:promociones"
   }
  ],
  "items": [
@@ -25503,12 +25638,12 @@
    "watch_id": "culmia:promociones"
   },
   {
-   "activo": 1,
+   "activo": 0,
    "content_hash": "173657bb5870853c",
    "enriquecido": 1,
    "first_seen": "2026-12-03T08:59:34+00:00",
    "item_key": "https://culmia.com/es/promociones/culmia-valgrande-alcobendas/",
-   "last_seen": "2026-12-03T08:59:34+00:00",
+   "last_seen": "2026-12-05T16:20:55+00:00",
    "lugares": "[]",
    "provincias": "[]",
    "relevante": 0,
@@ -25518,12 +25653,12 @@
    "watch_id": "culmia:promociones"
   },
   {
-   "activo": 0,
+   "activo": 1,
    "content_hash": "7342f2ff7feabe32",
    "enriquecido": 1,
-   "first_seen": "2026-11-30T20:12:58+00:00",
+   "first_seen": "2026-12-05T16:20:50+00:00",
    "item_key": "https://culmia.com/es/promociones/estado-en-comercializacion/",
-   "last_seen": "2026-12-04T15:55:35+00:00",
+   "last_seen": "2026-12-05T16:20:50+00:00",
    "lugares": "[]",
    "provincias": "[]",
    "relevante": 0,
@@ -25533,12 +25668,12 @@
    "watch_id": "culmia:promociones"
   },
   {
-   "activo": 0,
+   "activo": 1,
    "content_hash": "f328e2d653722530",
    "enriquecido": 1,
-   "first_seen": "2026-11-30T20:13:01+00:00",
+   "first_seen": "2026-12-05T16:20:51+00:00",
    "item_key": "https://culmia.com/es/promociones/estado-futuras/",
-   "last_seen": "2026-12-04T15:55:35+00:00",
+   "last_seen": "2026-12-05T16:20:51+00:00",
    "lugares": "[]",
    "provincias": "[]",
    "relevante": 0,
@@ -25548,12 +25683,12 @@
    "watch_id": "culmia:promociones"
   },
   {
-   "activo": 0,
+   "activo": 1,
    "content_hash": "90b2b6109ad06b8e",
    "enriquecido": 1,
-   "first_seen": "2026-11-30T20:13:03+00:00",
+   "first_seen": "2026-12-05T16:20:53+00:00",
    "item_key": "https://culmia.com/es/promociones/estado-vendidas/",
-   "last_seen": "2026-12-04T15:55:35+00:00",
+   "last_seen": "2026-12-05T16:20:53+00:00",
    "lugares": "[]",
    "provincias": "[]",
    "relevante": 0,
@@ -25563,12 +25698,12 @@
    "watch_id": "culmia:promociones"
   },
   {
-   "activo": 0,
+   "activo": 1,
    "content_hash": "8448fa4d755b0026",
    "enriquecido": 1,
-   "first_seen": "2026-11-24T18:53:03+00:00",
+   "first_seen": "2026-12-05T16:20:55+00:00",
    "item_key": "https://culmia.com/es/promociones/finca-mossara-una-idea-culmia/",
-   "last_seen": "2026-11-25T17:57:52+00:00",
+   "last_seen": "2026-12-05T16:20:55+00:00",
    "lugares": "[]",
    "provincias": "[]",
    "relevante": 0,
@@ -36183,12 +36318,12 @@
    "watch_id": "landco:suelos"
   },
   {
-   "activo": 1,
+   "activo": 0,
    "content_hash": "52d5a718f8bdafd9",
    "enriquecido": 0,
    "first_seen": "2026-08-25T10:12:33+00:00",
    "item_key": "https://landco.es/terrenos/suelo-urbano-c-la-traviata-s-n-parc-a-3-manz-9-fte-berrocal.html-10",
-   "last_seen": "2026-08-25T10:26:56+00:00",
+   "last_seen": "2026-12-05T16:19:59+00:00",
    "lugares": "[\"Berrocal\"]",
    "provincias": "[\"Huelva\"]",
    "relevante": 1,
@@ -36198,12 +36333,12 @@
    "watch_id": "landco:suelos"
   },
   {
-   "activo": 1,
+   "activo": 0,
    "content_hash": "ef2ce8e4c1bddf42",
    "enriquecido": 0,
    "first_seen": "2026-08-25T10:12:33+00:00",
    "item_key": "https://landco.es/terrenos/suelo-urbano-c-la-traviata-s-n-parc-a-3-manz-9-fte-berrocal.html-11",
-   "last_seen": "2026-08-25T10:26:56+00:00",
+   "last_seen": "2026-12-05T16:19:59+00:00",
    "lugares": "[\"Berrocal\"]",
    "provincias": "[\"Huelva\"]",
    "relevante": 1,
@@ -36213,12 +36348,12 @@
    "watch_id": "landco:suelos"
   },
   {
-   "activo": 1,
+   "activo": 0,
    "content_hash": "83bc921cc15bd9c1",
    "enriquecido": 0,
    "first_seen": "2026-08-25T10:12:33+00:00",
    "item_key": "https://landco.es/terrenos/suelo-urbano-c-la-traviata-s-n-parc-a-3-manz-9-fte-berrocal.html-6",
-   "last_seen": "2026-08-25T10:26:56+00:00",
+   "last_seen": "2026-12-05T16:19:59+00:00",
    "lugares": "[\"Berrocal\"]",
    "provincias": "[\"Huelva\"]",
    "relevante": 1,
@@ -36228,12 +36363,12 @@
    "watch_id": "landco:suelos"
   },
   {
-   "activo": 1,
+   "activo": 0,
    "content_hash": "4ea6911dbffb0f79",
    "enriquecido": 0,
    "first_seen": "2026-08-25T10:12:33+00:00",
    "item_key": "https://landco.es/terrenos/suelo-urbano-c-la-traviata-s-n-parc-a-3-manz-9-fte-berrocal.html-7",
-   "last_seen": "2026-08-25T10:26:56+00:00",
+   "last_seen": "2026-12-05T16:19:59+00:00",
    "lugares": "[\"Berrocal\"]",
    "provincias": "[\"Huelva\"]",
    "relevante": 1,
@@ -36243,12 +36378,12 @@
    "watch_id": "landco:suelos"
   },
   {
-   "activo": 1,
+   "activo": 0,
    "content_hash": "aae3311101391d6e",
    "enriquecido": 0,
    "first_seen": "2026-08-25T10:12:33+00:00",
    "item_key": "https://landco.es/terrenos/suelo-urbano-c-la-traviata-s-n-parc-a-3-manz-9-fte-berrocal.html-9",
-   "last_seen": "2026-08-25T10:26:56+00:00",
+   "last_seen": "2026-12-05T16:19:59+00:00",
    "lugares": "[\"Berrocal\"]",
    "provincias": "[\"Huelva\"]",
    "relevante": 1,
@@ -46346,7 +46481,7 @@
  ],
  "salud": [
   {
-   "fallos": 104,
+   "fallos": 105,
    "source_id": "aedas",
    "ultimo_estado": "HTTP 404",
    "ultimo_ok": null,
@@ -46356,151 +46491,151 @@
    "fallos": 0,
    "source_id": "aedas",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:54:58+00:00",
+   "ultimo_ok": "2026-12-05T16:20:08+00:00",
    "watch_id": "aedas:prensa"
   },
   {
    "fallos": 0,
    "source_id": "aedas",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:54:57+00:00",
+   "ultimo_ok": "2026-12-05T16:20:06+00:00",
    "watch_id": "aedas:promociones"
   },
   {
    "fallos": 0,
    "source_id": "aedas",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:54:59+00:00",
+   "ultimo_ok": "2026-12-05T16:20:08+00:00",
    "watch_id": "aedas:sevilla"
   },
   {
    "fallos": 0,
    "source_id": "bekinsa",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:54:08+00:00",
+   "ultimo_ok": "2026-12-05T16:19:19+00:00",
    "watch_id": "bekinsa:proyectos"
   },
   {
    "fallos": 0,
    "source_id": "bekinsa",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:54:14+00:00",
+   "ultimo_ok": "2026-12-05T16:19:25+00:00",
    "watch_id": "bekinsa:sitemap"
   },
   {
    "fallos": 0,
    "source_id": "caralca",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:50+00:00",
+   "ultimo_ok": "2026-12-05T16:21:07+00:00",
    "watch_id": "caralca:home"
   },
   {
    "fallos": 0,
    "source_id": "caralca",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:51+00:00",
+   "ultimo_ok": "2026-12-05T16:21:09+00:00",
    "watch_id": "caralca:titulares"
   },
   {
    "fallos": 0,
    "source_id": "culmia",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:33+00:00",
+   "ultimo_ok": "2026-12-05T16:20:46+00:00",
    "watch_id": "culmia:huelva"
   },
   {
    "fallos": 0,
    "source_id": "culmia",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:35+00:00",
+   "ultimo_ok": "2026-12-05T16:20:48+00:00",
    "watch_id": "culmia:promociones"
   },
   {
    "fallos": 0,
    "source_id": "culmia",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:35+00:00",
+   "ultimo_ok": "2026-12-05T16:20:48+00:00",
    "watch_id": "culmia:sevilla"
   },
   {
    "fallos": 0,
    "source_id": "grupoabu",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:54:29+00:00",
+   "ultimo_ok": "2026-12-05T16:19:39+00:00",
    "watch_id": "abu:huelva"
   },
   {
    "fallos": 0,
    "source_id": "grupoabu",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:54:27+00:00",
+   "ultimo_ok": "2026-12-05T16:19:38+00:00",
    "watch_id": "abu:prensa"
   },
   {
    "fallos": 0,
    "source_id": "grupoabu",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:54:30+00:00",
+   "ultimo_ok": "2026-12-05T16:19:41+00:00",
    "watch_id": "abu:sevilla"
   },
   {
    "fallos": 0,
    "source_id": "grupoabu",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:54:24+00:00",
+   "ultimo_ok": "2026-12-05T16:19:34+00:00",
    "watch_id": "abu:sitemap-promos"
   },
   {
    "fallos": 0,
    "source_id": "habitat",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:36+00:00",
+   "ultimo_ok": "2026-12-05T16:20:56+00:00",
    "watch_id": "habitat:sevilla"
   },
   {
    "fallos": 0,
    "source_id": "habitat",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:38+00:00",
+   "ultimo_ok": "2026-12-05T16:20:57+00:00",
    "watch_id": "habitat:sevilla-tit"
   },
   {
    "fallos": 0,
    "source_id": "iceberg",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:16+00:00",
+   "ultimo_ok": "2026-12-05T16:20:23+00:00",
    "watch_id": "iceberg:actualidad"
   },
   {
    "fallos": 0,
    "source_id": "iceberg",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:05+00:00",
+   "ultimo_ok": "2026-12-05T16:20:13+00:00",
    "watch_id": "iceberg:promociones"
   },
   {
    "fallos": 0,
    "source_id": "iceberg",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:14+00:00",
+   "ultimo_ok": "2026-12-05T16:20:21+00:00",
    "watch_id": "iceberg:sitemap"
   },
   {
-   "fallos": 18,
+   "fallos": 19,
    "source_id": "inmovista",
    "ultimo_estado": "HTTP 404",
    "ultimo_ok": "2026-11-15T14:43:38+00:00",
    "watch_id": "inmovista:inmuebles"
   },
   {
-   "fallos": 18,
+   "fallos": 19,
    "source_id": "inmovista",
    "ultimo_estado": "sin resultados",
    "ultimo_ok": "2026-11-15T14:43:48+00:00",
    "watch_id": "inmovista:sitemap"
   },
   {
-   "fallos": 18,
+   "fallos": 19,
    "source_id": "inmovista",
    "ultimo_estado": "HTTP 404",
    "ultimo_ok": "2026-11-15T14:43:40+00:00",
@@ -46510,25 +46645,25 @@
    "fallos": 0,
    "source_id": "insur",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:18+00:00",
+   "ultimo_ok": "2026-12-05T16:20:25+00:00",
    "watch_id": "insur:promociones"
   },
   {
    "fallos": 0,
    "source_id": "insur",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:19+00:00",
+   "ultimo_ok": "2026-12-05T16:20:26+00:00",
    "watch_id": "insur:titulares"
   },
   {
    "fallos": 0,
    "source_id": "intur",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:54:44+00:00",
+   "ultimo_ok": "2026-12-05T16:19:55+00:00",
    "watch_id": "intur:blog"
   },
   {
-   "fallos": 64,
+   "fallos": 65,
    "source_id": "intur",
    "ultimo_estado": "HTTP 503",
    "ultimo_ok": "2026-09-30T13:40:14+00:00",
@@ -46538,116 +46673,116 @@
    "fallos": 0,
    "source_id": "landco",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:54:45+00:00",
+   "ultimo_ok": "2026-12-05T16:19:55+00:00",
    "watch_id": "landco:promociones"
   },
   {
    "fallos": 0,
    "source_id": "landco",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:54:49+00:00",
+   "ultimo_ok": "2026-12-05T16:19:58+00:00",
    "watch_id": "landco:sitemap"
   },
   {
    "fallos": 0,
    "source_id": "landco",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:54:50+00:00",
+   "ultimo_ok": "2026-12-05T16:19:59+00:00",
    "watch_id": "landco:suelos"
   },
   {
    "fallos": 0,
    "source_id": "metrovacesa",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:27+00:00",
+   "ultimo_ok": "2026-12-05T16:20:40+00:00",
    "watch_id": "mvc:huelva"
   },
   {
    "fallos": 0,
    "source_id": "metrovacesa",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:30+00:00",
+   "ultimo_ok": "2026-12-05T16:20:43+00:00",
    "watch_id": "mvc:huelva-links"
   },
   {
    "fallos": 0,
    "source_id": "metrovacesa",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:23+00:00",
+   "ultimo_ok": "2026-12-05T16:20:27+00:00",
    "watch_id": "mvc:sevilla"
   },
   {
    "fallos": 0,
    "source_id": "metrovacesa",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:30+00:00",
+   "ultimo_ok": "2026-12-05T16:20:43+00:00",
    "watch_id": "mvc:sevilla-links"
   },
   {
    "fallos": 0,
    "source_id": "neinor",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:46+00:00",
+   "ultimo_ok": "2026-12-05T16:21:03+00:00",
    "watch_id": "neinor:huelva"
   },
   {
    "fallos": 0,
    "source_id": "neinor",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:49+00:00",
+   "ultimo_ok": "2026-12-05T16:21:06+00:00",
    "watch_id": "neinor:huelva-tit"
   },
   {
    "fallos": 0,
    "source_id": "neinor",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:45+00:00",
+   "ultimo_ok": "2026-12-05T16:21:02+00:00",
    "watch_id": "neinor:sevilla"
   },
   {
    "fallos": 0,
    "source_id": "neinor",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:47+00:00",
+   "ultimo_ok": "2026-12-05T16:21:05+00:00",
    "watch_id": "neinor:sevilla-tit"
   },
   {
    "fallos": 0,
    "source_id": "serprocol",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:55+00:00",
+   "ultimo_ok": "2026-12-05T16:21:12+00:00",
    "watch_id": "serprocol:en-curso"
   },
   {
    "fallos": 0,
    "source_id": "serprocol",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:55+00:00",
+   "ultimo_ok": "2026-12-05T16:21:12+00:00",
    "watch_id": "serprocol:titulares"
   },
   {
    "fallos": 0,
    "source_id": "sevilla2000",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:55+00:00",
+   "ultimo_ok": "2026-12-05T16:21:12+00:00",
    "watch_id": "sev2000:promotores"
   },
   {
    "fallos": 0,
    "source_id": "sevilla2000",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:57+00:00",
+   "ultimo_ok": "2026-12-05T16:21:14+00:00",
    "watch_id": "sev2000:titulares"
   },
   {
-   "fallos": 58,
+   "fallos": 59,
    "source_id": "solvia",
    "ultimo_estado": "sin resultados",
    "ultimo_ok": "2026-10-06T14:09:27+00:00",
    "watch_id": "solvia:municipios-alquiler"
   },
   {
-   "fallos": 58,
+   "fallos": 59,
    "source_id": "solvia",
    "ultimo_estado": "sin resultados",
    "ultimo_ok": "2026-10-06T14:09:26+00:00",
@@ -46657,42 +46792,42 @@
    "fallos": 0,
    "source_id": "solvia",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:54:04+00:00",
+   "ultimo_ok": "2026-12-05T16:19:17+00:00",
    "watch_id": "solvia:obra-nueva"
   },
   {
    "fallos": 0,
    "source_id": "urbanz",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:53:56+00:00",
+   "ultimo_ok": "2026-12-05T16:19:10+00:00",
    "watch_id": "urbanz:home"
   },
   {
    "fallos": 0,
    "source_id": "urbanz",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:53:57+00:00",
+   "ultimo_ok": "2026-12-05T16:19:10+00:00",
    "watch_id": "urbanz:sitemap"
   },
   {
    "fallos": 0,
    "source_id": "urbanz",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:54:00+00:00",
+   "ultimo_ok": "2026-12-05T16:19:14+00:00",
    "watch_id": "urbanz:titulares"
   },
   {
    "fallos": 0,
    "source_id": "viacelere",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:42+00:00",
+   "ultimo_ok": "2026-12-05T16:21:00+00:00",
    "watch_id": "viacelere:promociones"
   },
   {
    "fallos": 0,
    "source_id": "viacelere",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-04T15:55:44+00:00",
+   "ultimo_ok": "2026-12-05T16:21:02+00:00",
    "watch_id": "viacelere:sitemap"
   }
  ]
