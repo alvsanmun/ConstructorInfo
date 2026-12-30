@@ -12689,6 +12689,186 @@
    "ts": "2026-12-29T16:01:08+00:00",
    "url": "https://www.europapress.es/andalucia/sevilla-00357/noticia-alcala-sevilla-celebra-sorteo-107-viviendas-protegidas-avenida-mar-mediterraneo-martes-20261228152953.html",
    "watch_id": "viviendas protegidas Sevilla promotora"
+  },
+  {
+   "detalle": "Fallos consecutivos: 2. Ultimo estado: ConnectTimeout: HTTPSConnectionPool(host='urbanz.es', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='urbanz.es', port=443) at 0x7f808cd512e0>, 'Connection to urbanz.es timed out. (connect timeout=30)'))",
+   "id": 847,
+   "lugares": "[]",
+   "notificado": 0,
+   "provincias": "[]",
+   "relevante": 0,
+   "source_id": "urbanz",
+   "source_name": "Urbanz (gestora de cooperativas)",
+   "tipo": "web_caida",
+   "titulo": "Urbanz (gestora de cooperativas): web inaccesible",
+   "ts": "2026-12-30T15:05:09+00:00",
+   "url": "https://urbanz.es/",
+   "watch_id": "urbanz:home"
+  },
+  {
+   "detalle": "Fallos consecutivos: 2. Ultimo estado: sin resultados",
+   "id": 848,
+   "lugares": "[]",
+   "notificado": 0,
+   "provincias": "[]",
+   "relevante": 0,
+   "source_id": "urbanz",
+   "source_name": "Urbanz (gestora de cooperativas)",
+   "tipo": "web_caida",
+   "titulo": "Urbanz (gestora de cooperativas): web inaccesible",
+   "ts": "2026-12-30T15:06:46+00:00",
+   "url": "https://urbanz.es/sitemap.xml",
+   "watch_id": "urbanz:sitemap"
+  },
+  {
+   "detalle": "Fallos consecutivos: 2. Ultimo estado: ConnectTimeout: HTTPSConnectionPool(host='urbanz.es', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='urbanz.es', port=443) at 0x7f808cd52240>, 'Connection to urbanz.es timed out. (connect timeout=30)'))",
+   "id": 849,
+   "lugares": "[]",
+   "notificado": 1,
+   "provincias": "[]",
+   "relevante": 0,
+   "source_id": "urbanz",
+   "source_name": "Urbanz (gestora de cooperativas)",
+   "tipo": "web_caida",
+   "titulo": "Urbanz (gestora de cooperativas): web inaccesible",
+   "ts": "2026-12-30T15:08:23+00:00",
+   "url": "https://urbanz.es/",
+   "watch_id": "urbanz:titulares"
+  },
+  {
+   "detalle": "Fallos consecutivos: 2. Ultimo estado: sin resultados",
+   "id": 850,
+   "lugares": "[]",
+   "notificado": 1,
+   "provincias": "[]",
+   "relevante": 0,
+   "source_id": "bekinsa",
+   "source_name": "Bekinsa",
+   "tipo": "web_caida",
+   "titulo": "Bekinsa: web inaccesible",
+   "ts": "2026-12-30T15:08:30+00:00",
+   "url": "https://bekinsa.es/sitemap_index.xml",
+   "watch_id": "bekinsa:sitemap"
+  },
+  {
+   "detalle": "Lider nacional por numero de proyectos; tiene pagina propia de Huelva y de Sevilla.",
+   "id": 851,
+   "lugares": "[\"Palmas Altas\", \"Sevilla\"]",
+   "notificado": 0,
+   "provincias": "[\"Sevilla\"]",
+   "relevante": 1,
+   "source_id": "metrovacesa",
+   "source_name": "Metrovacesa",
+   "tipo": "nuevo",
+   "titulo": "Ver promoción",
+   "ts": "2026-12-30T15:15:10+00:00",
+   "url": "https://metrovacesa.com/promociones/sevilla/sevilla-capital/residencial-almanzor-palmas-altas/",
+   "watch_id": "mvc:sevilla-links"
+  },
+  {
+   "detalle": "Ya no aparece en el listado (posible fin de comercializacion).",
+   "id": 852,
+   "lugares": "[\"Sevilla\"]",
+   "notificado": 0,
+   "provincias": "[\"Sevilla\"]",
+   "relevante": 1,
+   "source_id": "metrovacesa",
+   "source_name": "Metrovacesa",
+   "tipo": "retirado",
+   "titulo": "Ver promoción",
+   "ts": "2026-12-30T15:15:10+00:00",
+   "url": "https://metrovacesa.com/promociones/sevilla/sevilla-capital/residencial-etna/",
+   "watch_id": "mvc:sevilla-links"
+  },
+  {
+   "detalle": "Antes decia: Entrega primavera 2027 Habitat Itálica Sevilla, Sevilla 3, 4 Dormitorios Desde 640.000 € Promoción en construcción",
+   "id": 853,
+   "lugares": "[\"Sevilla\"]",
+   "notificado": 1,
+   "provincias": "[\"Sevilla\"]",
+   "relevante": 1,
+   "source_id": "habitat",
+   "source_name": "Habitat Inmobiliaria",
+   "tipo": "cambio",
+   "titulo": "Entrega primavera 2027 Habitat Itálica Sevilla, Sevilla 3 Dormitorios Desde 699.000 € Promoción en construcción",
+   "ts": "2026-12-30T15:15:16+00:00",
+   "url": "https://www.habitatinmobiliaria.com/promociones/sevilla/habitat-italica/",
+   "watch_id": "habitat:sevilla"
+  },
+  {
+   "detalle": "Fallos consecutivos: 3. Ultimo estado: ConnectTimeout: HTTPSConnectionPool(host='www.sevilla-2000.com', port=443): Max retries exceeded with url: /servicios-promotores (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sevilla-2000.com', port=443) at 0x7f808c2f6600>, 'Connection to www.sevilla-2000.com timed out. (connect timeout=30)'))",
+   "id": 854,
+   "lugares": "[]",
+   "notificado": 1,
+   "provincias": "[]",
+   "relevante": 0,
+   "source_id": "sevilla2000",
+   "source_name": "Sevilla 2000 (obra nueva y cooperativas)",
+   "tipo": "web_caida",
+   "titulo": "Sevilla 2000 (obra nueva y cooperativas): web inaccesible",
+   "ts": "2026-12-30T15:17:41+00:00",
+   "url": "https://www.sevilla-2000.com/servicios-promotores",
+   "watch_id": "sev2000:promotores"
+  },
+  {
+   "detalle": "Fallos consecutivos: 3. Ultimo estado: ConnectTimeout: HTTPSConnectionPool(host='www.sevilla-2000.com', port=443): Max retries exceeded with url: /servicios-promotores (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sevilla-2000.com', port=443) at 0x7f808c382060>, 'Connection to www.sevilla-2000.com timed out. (connect timeout=30)'))",
+   "id": 855,
+   "lugares": "[]",
+   "notificado": 1,
+   "provincias": "[]",
+   "relevante": 0,
+   "source_id": "sevilla2000",
+   "source_name": "Sevilla 2000 (obra nueva y cooperativas)",
+   "tipo": "web_caida",
+   "titulo": "Sevilla 2000 (obra nueva y cooperativas): web inaccesible",
+   "ts": "2026-12-30T15:19:18+00:00",
+   "url": "https://www.sevilla-2000.com/servicios-promotores",
+   "watch_id": "sev2000:titulares"
+  },
+  {
+   "detalle": "abc.es",
+   "id": 856,
+   "lugares": "[\"Sevilla\"]",
+   "notificado": 0,
+   "provincias": "[\"Sevilla\"]",
+   "relevante": 1,
+   "source_id": "prensa",
+   "source_name": "Prensa / descubrimiento",
+   "tipo": "prensa",
+   "titulo": "El nuevo residencial de Sevilla con pisos desde 195.000 euros: hay viviendas con patio privado y dúplex con terraza",
+   "ts": "2026-12-30T15:19:26+00:00",
+   "url": "https://www.abc.es/sevilla/economia/inmobiliario/nuevo-residencial-sevilla-pisos-195000-euros-viviendas-20261230124533-nts.html",
+   "watch_id": "promotora viviendas Sevilla \"obra nueva\""
+  },
+  {
+   "detalle": "abc.es",
+   "id": 857,
+   "lugares": "[\"Sevilla\"]",
+   "notificado": 0,
+   "provincias": "[\"Sevilla\"]",
+   "relevante": 1,
+   "source_id": "prensa",
+   "source_name": "Prensa / descubrimiento",
+   "tipo": "prensa",
+   "titulo": "La Diputación de Sevilla impulsa 424 VPO en siete pueblos con anticipos de casi 23 millones",
+   "ts": "2026-12-30T15:19:31+00:00",
+   "url": "https://www.abc.es/sevilla/provincia/diputacion-sevilla-impulsa-424-vpo-siete-pueblos-20261230133259-nts.html",
+   "watch_id": "viviendas protegidas Sevilla promotora"
+  },
+  {
+   "detalle": "diariodesevilla.es",
+   "id": 858,
+   "lugares": "[\"Ecija\"]",
+   "notificado": 0,
+   "provincias": "[\"Sevilla\"]",
+   "relevante": 1,
+   "source_id": "prensa",
+   "source_name": "Prensa / descubrimiento",
+   "tipo": "prensa",
+   "titulo": "El caso de las 91 viviendas de Écija vendidas a un fondo buitre llega al Constitucional",
+   "ts": "2026-12-30T15:19:31+00:00",
+   "url": "https://www.diariodesevilla.es/juzgado_de_guardia/actualidad/caso-91-viviendas-ecija-vendidas-fondo-buitre-tribunal-constitucional_0_2008812514.html",
+   "watch_id": "viviendas protegidas Sevilla promotora"
   }
  ],
  "items": [
@@ -33784,16 +33964,16 @@
   },
   {
    "activo": 1,
-   "content_hash": "814e900323191ce5",
+   "content_hash": "5e4b1a3569768786",
    "enriquecido": 0,
    "first_seen": "2026-08-25T10:16:50+00:00",
    "item_key": "https://habitatinmobiliaria.com/promociones/sevilla/habitat-italica/",
-   "last_seen": "2026-12-29T15:56:54+00:00",
+   "last_seen": "2026-12-30T15:15:16+00:00",
    "lugares": "[\"Sevilla\"]",
    "provincias": "[\"Sevilla\"]",
    "relevante": 1,
    "source_id": "habitat",
-   "title": "Entrega primavera 2027 Habitat Itálica Sevilla, Sevilla 3, 4 Dormitorios Desde 640.000 € Promoción en construcción",
+   "title": "Entrega primavera 2027 Habitat Itálica Sevilla, Sevilla 3 Dormitorios Desde 699.000 € Promoción en construcción",
    "url": "https://www.habitatinmobiliaria.com/promociones/sevilla/habitat-italica/",
    "watch_id": "habitat:sevilla"
   },
@@ -40488,12 +40668,12 @@
    "watch_id": "mvc:sevilla-links"
   },
   {
-   "activo": 0,
+   "activo": 1,
    "content_hash": "a25a71ac18d8c953",
    "enriquecido": 0,
-   "first_seen": "2026-08-25T10:15:59+00:00",
+   "first_seen": "2026-12-30T15:15:10+00:00",
    "item_key": "https://metrovacesa.com/promociones/sevilla/sevilla-capital/residencial-almanzor-palmas-altas/",
-   "last_seen": "2026-10-01T14:27:53+00:00",
+   "last_seen": "2026-12-30T15:15:10+00:00",
    "lugares": "[\"Palmas Altas\", \"Sevilla\"]",
    "provincias": "[\"Sevilla\"]",
    "relevante": 1,
@@ -40503,12 +40683,12 @@
    "watch_id": "mvc:sevilla-links"
   },
   {
-   "activo": 1,
+   "activo": 0,
    "content_hash": "a25a71ac18d8c953",
    "enriquecido": 0,
    "first_seen": "2026-08-25T10:15:59+00:00",
    "item_key": "https://metrovacesa.com/promociones/sevilla/sevilla-capital/residencial-etna/",
-   "last_seen": "2026-08-25T10:27:26+00:00",
+   "last_seen": "2026-12-30T15:15:10+00:00",
    "lugares": "[\"Sevilla\"]",
    "provincias": "[\"Sevilla\"]",
    "relevante": 1,
@@ -48431,7 +48611,7 @@
  ],
  "salud": [
   {
-   "fallos": 129,
+   "fallos": 130,
    "source_id": "aedas",
    "ultimo_estado": "HTTP 404",
    "ultimo_ok": null,
@@ -48441,32 +48621,32 @@
    "fallos": 0,
    "source_id": "aedas",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:56:21+00:00",
+   "ultimo_ok": "2026-12-30T15:14:39+00:00",
    "watch_id": "aedas:prensa"
   },
   {
    "fallos": 0,
    "source_id": "aedas",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:56:19+00:00",
+   "ultimo_ok": "2026-12-30T15:14:34+00:00",
    "watch_id": "aedas:promociones"
   },
   {
    "fallos": 0,
    "source_id": "aedas",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:56:22+00:00",
+   "ultimo_ok": "2026-12-30T15:14:40+00:00",
    "watch_id": "aedas:sevilla"
   },
   {
    "fallos": 0,
    "source_id": "bekinsa",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:50:13+00:00",
+   "ultimo_ok": "2026-12-30T15:08:28+00:00",
    "watch_id": "bekinsa:proyectos"
   },
   {
-   "fallos": 1,
+   "fallos": 2,
    "source_id": "bekinsa",
    "ultimo_estado": "sin resultados",
    "ultimo_ok": "2026-12-28T17:42:50+00:00",
@@ -48476,118 +48656,118 @@
    "fallos": 0,
    "source_id": "caralca",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:57:07+00:00",
+   "ultimo_ok": "2026-12-30T15:15:30+00:00",
    "watch_id": "caralca:home"
   },
   {
    "fallos": 0,
    "source_id": "caralca",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:57:08+00:00",
+   "ultimo_ok": "2026-12-30T15:15:31+00:00",
    "watch_id": "caralca:titulares"
   },
   {
    "fallos": 0,
    "source_id": "culmia",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:56:51+00:00",
+   "ultimo_ok": "2026-12-30T15:15:13+00:00",
    "watch_id": "culmia:huelva"
   },
   {
    "fallos": 0,
    "source_id": "culmia",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:56:53+00:00",
+   "ultimo_ok": "2026-12-30T15:15:15+00:00",
    "watch_id": "culmia:promociones"
   },
   {
    "fallos": 0,
    "source_id": "culmia",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:56:52+00:00",
+   "ultimo_ok": "2026-12-30T15:15:15+00:00",
    "watch_id": "culmia:sevilla"
   },
   {
    "fallos": 0,
    "source_id": "grupoabu",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:50:33+00:00",
+   "ultimo_ok": "2026-12-30T15:08:47+00:00",
    "watch_id": "abu:huelva"
   },
   {
    "fallos": 0,
    "source_id": "grupoabu",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:50:31+00:00",
+   "ultimo_ok": "2026-12-30T15:08:46+00:00",
    "watch_id": "abu:prensa"
   },
   {
    "fallos": 0,
    "source_id": "grupoabu",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:50:35+00:00",
+   "ultimo_ok": "2026-12-30T15:08:49+00:00",
    "watch_id": "abu:sevilla"
   },
   {
    "fallos": 0,
    "source_id": "grupoabu",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:50:26+00:00",
+   "ultimo_ok": "2026-12-30T15:08:42+00:00",
    "watch_id": "abu:sitemap-promos"
   },
   {
    "fallos": 0,
    "source_id": "habitat",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:56:54+00:00",
+   "ultimo_ok": "2026-12-30T15:15:16+00:00",
    "watch_id": "habitat:sevilla"
   },
   {
    "fallos": 0,
    "source_id": "habitat",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:56:55+00:00",
+   "ultimo_ok": "2026-12-30T15:15:17+00:00",
    "watch_id": "habitat:sevilla-tit"
   },
   {
    "fallos": 0,
    "source_id": "iceberg",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:56:38+00:00",
+   "ultimo_ok": "2026-12-30T15:14:59+00:00",
    "watch_id": "iceberg:actualidad"
   },
   {
    "fallos": 0,
    "source_id": "iceberg",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:56:27+00:00",
+   "ultimo_ok": "2026-12-30T15:14:45+00:00",
    "watch_id": "iceberg:promociones"
   },
   {
    "fallos": 0,
    "source_id": "iceberg",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:56:36+00:00",
+   "ultimo_ok": "2026-12-30T15:14:57+00:00",
    "watch_id": "iceberg:sitemap"
   },
   {
-   "fallos": 43,
+   "fallos": 44,
    "source_id": "inmovista",
-   "ultimo_estado": "ConnectTimeout: HTTPSConnectionPool(host='inmovista.net', port=443): Max retries exceeded with url: /inmuebles/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='inmovista.net', port=443) at 0x7f468d4ecb00>, 'Connection to inmovista.net timed out. (connect timeout=30)'))",
+   "ultimo_estado": "ConnectTimeout: HTTPSConnectionPool(host='inmovista.net', port=443): Max retries exceeded with url: /inmuebles/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='inmovista.net', port=443) at 0x7f808c634a10>, 'Connection to inmovista.net timed out. (connect timeout=30)'))",
    "ultimo_ok": "2026-11-15T14:43:38+00:00",
    "watch_id": "inmovista:inmuebles"
   },
   {
-   "fallos": 43,
+   "fallos": 44,
    "source_id": "inmovista",
    "ultimo_estado": "sin resultados",
    "ultimo_ok": "2026-11-15T14:43:48+00:00",
    "watch_id": "inmovista:sitemap"
   },
   {
-   "fallos": 43,
+   "fallos": 44,
    "source_id": "inmovista",
-   "ultimo_estado": "ConnectTimeout: HTTPSConnectionPool(host='inmovista.net', port=443): Max retries exceeded with url: /inmuebles/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='inmovista.net', port=443) at 0x7f468d4d3290>, 'Connection to inmovista.net timed out. (connect timeout=30)'))",
+   "ultimo_estado": "ConnectTimeout: HTTPSConnectionPool(host='inmovista.net', port=443): Max retries exceeded with url: /inmuebles/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='inmovista.net', port=443) at 0x7f808c61b1d0>, 'Connection to inmovista.net timed out. (connect timeout=30)'))",
    "ultimo_ok": "2026-11-15T14:43:40+00:00",
    "watch_id": "inmovista:titulares"
   },
@@ -48595,25 +48775,25 @@
    "fallos": 0,
    "source_id": "insur",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:56:39+00:00",
+   "ultimo_ok": "2026-12-30T15:15:00+00:00",
    "watch_id": "insur:promociones"
   },
   {
    "fallos": 0,
    "source_id": "insur",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:56:40+00:00",
+   "ultimo_ok": "2026-12-30T15:15:01+00:00",
    "watch_id": "insur:titulares"
   },
   {
    "fallos": 0,
    "source_id": "intur",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:56:07+00:00",
+   "ultimo_ok": "2026-12-30T15:14:21+00:00",
    "watch_id": "intur:blog"
   },
   {
-   "fallos": 89,
+   "fallos": 90,
    "source_id": "intur",
    "ultimo_estado": "HTTP 503",
    "ultimo_ok": "2026-09-30T13:40:14+00:00",
@@ -48623,116 +48803,116 @@
    "fallos": 0,
    "source_id": "landco",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:56:08+00:00",
+   "ultimo_ok": "2026-12-30T15:14:22+00:00",
    "watch_id": "landco:promociones"
   },
   {
    "fallos": 0,
    "source_id": "landco",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:56:10+00:00",
+   "ultimo_ok": "2026-12-30T15:14:24+00:00",
    "watch_id": "landco:sitemap"
   },
   {
    "fallos": 0,
    "source_id": "landco",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:56:12+00:00",
+   "ultimo_ok": "2026-12-30T15:14:26+00:00",
    "watch_id": "landco:suelos"
   },
   {
    "fallos": 0,
    "source_id": "metrovacesa",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:56:46+00:00",
+   "ultimo_ok": "2026-12-30T15:15:06+00:00",
    "watch_id": "mvc:huelva"
   },
   {
    "fallos": 0,
    "source_id": "metrovacesa",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:56:46+00:00",
+   "ultimo_ok": "2026-12-30T15:15:09+00:00",
    "watch_id": "mvc:huelva-links"
   },
   {
    "fallos": 0,
    "source_id": "metrovacesa",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:56:42+00:00",
+   "ultimo_ok": "2026-12-30T15:15:02+00:00",
    "watch_id": "mvc:sevilla"
   },
   {
    "fallos": 0,
    "source_id": "metrovacesa",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:56:48+00:00",
+   "ultimo_ok": "2026-12-30T15:15:10+00:00",
    "watch_id": "mvc:sevilla-links"
   },
   {
    "fallos": 0,
    "source_id": "neinor",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:57:02+00:00",
+   "ultimo_ok": "2026-12-30T15:15:25+00:00",
    "watch_id": "neinor:huelva"
   },
   {
    "fallos": 0,
    "source_id": "neinor",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:57:05+00:00",
+   "ultimo_ok": "2026-12-30T15:15:28+00:00",
    "watch_id": "neinor:huelva-tit"
   },
   {
    "fallos": 0,
    "source_id": "neinor",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:57:01+00:00",
+   "ultimo_ok": "2026-12-30T15:15:24+00:00",
    "watch_id": "neinor:sevilla"
   },
   {
    "fallos": 0,
    "source_id": "neinor",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:57:04+00:00",
+   "ultimo_ok": "2026-12-30T15:15:27+00:00",
    "watch_id": "neinor:sevilla-tit"
   },
   {
    "fallos": 0,
    "source_id": "serprocol",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:57:10+00:00",
+   "ultimo_ok": "2026-12-30T15:15:32+00:00",
    "watch_id": "serprocol:en-curso"
   },
   {
    "fallos": 0,
    "source_id": "serprocol",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:57:11+00:00",
+   "ultimo_ok": "2026-12-30T15:15:34+00:00",
    "watch_id": "serprocol:titulares"
   },
   {
-   "fallos": 2,
+   "fallos": 3,
    "source_id": "sevilla2000",
-   "ultimo_estado": "ConnectTimeout: HTTPSConnectionPool(host='www.sevilla-2000.com', port=443): Max retries exceeded with url: /servicios-promotores (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sevilla-2000.com', port=443) at 0x7f468d7cdd30>, 'Connection to www.sevilla-2000.com timed out. (connect timeout=30)'))",
+   "ultimo_estado": "ConnectTimeout: HTTPSConnectionPool(host='www.sevilla-2000.com', port=443): Max retries exceeded with url: /servicios-promotores (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sevilla-2000.com', port=443) at 0x7f808c2f6600>, 'Connection to www.sevilla-2000.com timed out. (connect timeout=30)'))",
    "ultimo_ok": "2026-12-27T14:30:58+00:00",
    "watch_id": "sev2000:promotores"
   },
   {
-   "fallos": 2,
+   "fallos": 3,
    "source_id": "sevilla2000",
-   "ultimo_estado": "ConnectTimeout: HTTPSConnectionPool(host='www.sevilla-2000.com', port=443): Max retries exceeded with url: /servicios-promotores (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sevilla-2000.com', port=443) at 0x7f468d87ae70>, 'Connection to www.sevilla-2000.com timed out. (connect timeout=30)'))",
+   "ultimo_estado": "ConnectTimeout: HTTPSConnectionPool(host='www.sevilla-2000.com', port=443): Max retries exceeded with url: /servicios-promotores (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sevilla-2000.com', port=443) at 0x7f808c382060>, 'Connection to www.sevilla-2000.com timed out. (connect timeout=30)'))",
    "ultimo_ok": "2026-12-27T14:30:59+00:00",
    "watch_id": "sev2000:titulares"
   },
   {
-   "fallos": 83,
+   "fallos": 84,
    "source_id": "solvia",
    "ultimo_estado": "sin resultados",
    "ultimo_ok": "2026-10-06T14:09:27+00:00",
    "watch_id": "solvia:municipios-alquiler"
   },
   {
-   "fallos": 83,
+   "fallos": 84,
    "source_id": "solvia",
    "ultimo_estado": "sin resultados",
    "ultimo_ok": "2026-10-06T14:09:26+00:00",
@@ -48742,27 +48922,27 @@
    "fallos": 0,
    "source_id": "solvia",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:50:07+00:00",
+   "ultimo_ok": "2026-12-30T15:08:27+00:00",
    "watch_id": "solvia:obra-nueva"
   },
   {
-   "fallos": 1,
+   "fallos": 2,
    "source_id": "urbanz",
-   "ultimo_estado": "ConnectTimeout: HTTPSConnectionPool(host='urbanz.es', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='urbanz.es', port=443) at 0x7f468dc4d190>, 'Connection to urbanz.es timed out. (connect timeout=30)'))",
+   "ultimo_estado": "ConnectTimeout: HTTPSConnectionPool(host='urbanz.es', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='urbanz.es', port=443) at 0x7f808cd512e0>, 'Connection to urbanz.es timed out. (connect timeout=30)'))",
    "ultimo_ok": "2026-12-28T17:42:28+00:00",
    "watch_id": "urbanz:home"
   },
   {
-   "fallos": 1,
+   "fallos": 2,
    "source_id": "urbanz",
    "ultimo_estado": "sin resultados",
    "ultimo_ok": "2026-12-28T17:42:28+00:00",
    "watch_id": "urbanz:sitemap"
   },
   {
-   "fallos": 1,
+   "fallos": 2,
    "source_id": "urbanz",
-   "ultimo_estado": "ConnectTimeout: HTTPSConnectionPool(host='urbanz.es', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='urbanz.es', port=443) at 0x7f468dc4e2a0>, 'Connection to urbanz.es timed out. (connect timeout=30)'))",
+   "ultimo_estado": "ConnectTimeout: HTTPSConnectionPool(host='urbanz.es', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='urbanz.es', port=443) at 0x7f808cd52240>, 'Connection to urbanz.es timed out. (connect timeout=30)'))",
    "ultimo_ok": "2026-12-28T17:42:32+00:00",
    "watch_id": "urbanz:titulares"
   },
@@ -48770,14 +48950,14 @@
    "fallos": 0,
    "source_id": "viacelere",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:56:58+00:00",
+   "ultimo_ok": "2026-12-30T15:15:22+00:00",
    "watch_id": "viacelere:promociones"
   },
   {
    "fallos": 0,
    "source_id": "viacelere",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2026-12-29T15:57:00+00:00",
+   "ultimo_ok": "2026-12-30T15:15:23+00:00",
    "watch_id": "viacelere:sitemap"
   }
  ]
