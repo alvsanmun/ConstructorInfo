@@ -13019,6 +13019,36 @@
    "ts": "2027-01-01T15:49:20+00:00",
    "url": "https://www.lavozdelsur.es/ediciones/sevilla-provincia/alcala-de-guadaira/sorteo-de-107-viviendas-protegidas-en-alcala-de-guadaira-consulta-el-horario-precios-y-adjudicacion-antes-de-acudir.html",
    "watch_id": "viviendas protegidas Sevilla promotora"
+  },
+  {
+   "detalle": "Promotora nacional con obra en Huelva capital y en Sevilla.",
+   "id": 869,
+   "lugares": "[]",
+   "notificado": 1,
+   "provincias": "[]",
+   "relevante": 0,
+   "source_id": "culmia",
+   "source_name": "Culmia",
+   "tipo": "nuevo",
+   "titulo": "Culmia Pozuelo De Alarcon",
+   "ts": "2027-01-02T14:27:10+00:00",
+   "url": "https://www.culmia.com/es/promociones/culmia-pozuelo-de-alarcon/",
+   "watch_id": "culmia:promociones"
+  },
+  {
+   "detalle": "abc.es",
+   "id": 870,
+   "lugares": "[\"Sevilla\"]",
+   "notificado": 0,
+   "provincias": "[\"Sevilla\"]",
+   "relevante": 1,
+   "source_id": "prensa",
+   "source_name": "Prensa / descubrimiento",
+   "tipo": "prensa",
+   "titulo": "La vivienda seguirá al alza en Sevilla en 2027 pese a la caída de las ventas",
+   "ts": "2027-01-02T14:27:40+00:00",
+   "url": "https://www.abc.es/sevilla/economia/vivienda-seguira-alza-2027-pese-caida-ventas-20270101070951-nts.html",
+   "watch_id": "promotora viviendas Sevilla \"obra nueva\""
   }
  ],
  "items": [
@@ -27573,12 +27603,12 @@
    "watch_id": "culmia:promociones"
   },
   {
-   "activo": 0,
+   "activo": 1,
    "content_hash": "e65798024d130eae",
    "enriquecido": 1,
-   "first_seen": "2026-12-23T14:52:52+00:00",
+   "first_seen": "2027-01-02T14:27:10+00:00",
    "item_key": "https://culmia.com/es/promociones/culmia-pozuelo-de-alarcon/",
-   "last_seen": "2026-12-24T14:49:48+00:00",
+   "last_seen": "2027-01-02T14:27:10+00:00",
    "lugares": "[]",
    "provincias": "[]",
    "relevante": 0,
@@ -27618,12 +27648,12 @@
    "watch_id": "culmia:promociones"
   },
   {
-   "activo": 1,
+   "activo": 0,
    "content_hash": "173657bb5870853c",
    "enriquecido": 1,
    "first_seen": "2026-12-31T15:16:28+00:00",
    "item_key": "https://culmia.com/es/promociones/culmia-valgrande-alcobendas/",
-   "last_seen": "2026-12-31T15:16:28+00:00",
+   "last_seen": "2027-01-02T14:27:10+00:00",
    "lugares": "[]",
    "provincias": "[]",
    "relevante": 0,
@@ -48761,7 +48791,7 @@
  ],
  "salud": [
   {
-   "fallos": 132,
+   "fallos": 133,
    "source_id": "aedas",
    "ultimo_estado": "HTTP 404",
    "ultimo_ok": null,
@@ -48771,151 +48801,151 @@
    "fallos": 0,
    "source_id": "aedas",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:48:09+00:00",
+   "ultimo_ok": "2027-01-02T14:26:36+00:00",
    "watch_id": "aedas:prensa"
   },
   {
    "fallos": 0,
    "source_id": "aedas",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:48:04+00:00",
+   "ultimo_ok": "2027-01-02T14:26:35+00:00",
    "watch_id": "aedas:promociones"
   },
   {
    "fallos": 0,
    "source_id": "aedas",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:48:10+00:00",
+   "ultimo_ok": "2027-01-02T14:26:37+00:00",
    "watch_id": "aedas:sevilla"
   },
   {
    "fallos": 0,
    "source_id": "bekinsa",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:47:14+00:00",
+   "ultimo_ok": "2027-01-02T14:25:45+00:00",
    "watch_id": "bekinsa:proyectos"
   },
   {
    "fallos": 0,
    "source_id": "bekinsa",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:47:19+00:00",
+   "ultimo_ok": "2027-01-02T14:25:50+00:00",
    "watch_id": "bekinsa:sitemap"
   },
   {
    "fallos": 0,
    "source_id": "caralca",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:48:59+00:00",
+   "ultimo_ok": "2027-01-02T14:27:24+00:00",
    "watch_id": "caralca:home"
   },
   {
    "fallos": 0,
    "source_id": "caralca",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:49:00+00:00",
+   "ultimo_ok": "2027-01-02T14:27:25+00:00",
    "watch_id": "caralca:titulares"
   },
   {
    "fallos": 0,
    "source_id": "culmia",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:48:43+00:00",
+   "ultimo_ok": "2027-01-02T14:27:07+00:00",
    "watch_id": "culmia:huelva"
   },
   {
    "fallos": 0,
    "source_id": "culmia",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:48:45+00:00",
+   "ultimo_ok": "2027-01-02T14:27:09+00:00",
    "watch_id": "culmia:promociones"
   },
   {
    "fallos": 0,
    "source_id": "culmia",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:48:45+00:00",
+   "ultimo_ok": "2027-01-02T14:27:09+00:00",
    "watch_id": "culmia:sevilla"
   },
   {
    "fallos": 0,
    "source_id": "grupoabu",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:47:35+00:00",
+   "ultimo_ok": "2027-01-02T14:26:06+00:00",
    "watch_id": "abu:huelva"
   },
   {
    "fallos": 0,
    "source_id": "grupoabu",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:47:34+00:00",
+   "ultimo_ok": "2027-01-02T14:26:05+00:00",
    "watch_id": "abu:prensa"
   },
   {
    "fallos": 0,
    "source_id": "grupoabu",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:47:37+00:00",
+   "ultimo_ok": "2027-01-02T14:26:08+00:00",
    "watch_id": "abu:sevilla"
   },
   {
    "fallos": 0,
    "source_id": "grupoabu",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:47:30+00:00",
+   "ultimo_ok": "2027-01-02T14:26:01+00:00",
    "watch_id": "abu:sitemap-promos"
   },
   {
    "fallos": 0,
    "source_id": "habitat",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:48:46+00:00",
+   "ultimo_ok": "2027-01-02T14:27:11+00:00",
    "watch_id": "habitat:sevilla"
   },
   {
    "fallos": 0,
    "source_id": "habitat",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:48:47+00:00",
+   "ultimo_ok": "2027-01-02T14:27:12+00:00",
    "watch_id": "habitat:sevilla-tit"
   },
   {
    "fallos": 0,
    "source_id": "iceberg",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:48:25+00:00",
+   "ultimo_ok": "2027-01-02T14:26:53+00:00",
    "watch_id": "iceberg:actualidad"
   },
   {
    "fallos": 0,
    "source_id": "iceberg",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:48:15+00:00",
+   "ultimo_ok": "2027-01-02T14:26:43+00:00",
    "watch_id": "iceberg:promociones"
   },
   {
    "fallos": 0,
    "source_id": "iceberg",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:48:23+00:00",
+   "ultimo_ok": "2027-01-02T14:26:51+00:00",
    "watch_id": "iceberg:sitemap"
   },
   {
-   "fallos": 46,
+   "fallos": 47,
    "source_id": "inmovista",
    "ultimo_estado": "HTTP 404",
    "ultimo_ok": "2026-11-15T14:43:38+00:00",
    "watch_id": "inmovista:inmuebles"
   },
   {
-   "fallos": 46,
+   "fallos": 47,
    "source_id": "inmovista",
    "ultimo_estado": "sin resultados",
    "ultimo_ok": "2026-11-15T14:43:48+00:00",
    "watch_id": "inmovista:sitemap"
   },
   {
-   "fallos": 46,
+   "fallos": 47,
    "source_id": "inmovista",
    "ultimo_estado": "HTTP 404",
    "ultimo_ok": "2026-11-15T14:43:40+00:00",
@@ -48925,25 +48955,25 @@
    "fallos": 0,
    "source_id": "insur",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:48:27+00:00",
+   "ultimo_ok": "2027-01-02T14:26:55+00:00",
    "watch_id": "insur:promociones"
   },
   {
    "fallos": 0,
    "source_id": "insur",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:48:29+00:00",
+   "ultimo_ok": "2027-01-02T14:26:56+00:00",
    "watch_id": "insur:titulares"
   },
   {
    "fallos": 0,
    "source_id": "intur",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:47:51+00:00",
+   "ultimo_ok": "2027-01-02T14:26:22+00:00",
    "watch_id": "intur:blog"
   },
   {
-   "fallos": 92,
+   "fallos": 93,
    "source_id": "intur",
    "ultimo_estado": "HTTP 503",
    "ultimo_ok": "2026-09-30T13:40:14+00:00",
@@ -48953,116 +48983,116 @@
    "fallos": 0,
    "source_id": "landco",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:47:53+00:00",
+   "ultimo_ok": "2027-01-02T14:26:24+00:00",
    "watch_id": "landco:promociones"
   },
   {
    "fallos": 0,
    "source_id": "landco",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:47:55+00:00",
+   "ultimo_ok": "2027-01-02T14:26:26+00:00",
    "watch_id": "landco:sitemap"
   },
   {
    "fallos": 0,
    "source_id": "landco",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:47:56+00:00",
+   "ultimo_ok": "2027-01-02T14:26:28+00:00",
    "watch_id": "landco:suelos"
   },
   {
    "fallos": 0,
    "source_id": "metrovacesa",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:48:37+00:00",
+   "ultimo_ok": "2027-01-02T14:27:03+00:00",
    "watch_id": "mvc:huelva"
   },
   {
    "fallos": 0,
    "source_id": "metrovacesa",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:48:40+00:00",
+   "ultimo_ok": "2027-01-02T14:27:03+00:00",
    "watch_id": "mvc:huelva-links"
   },
   {
    "fallos": 0,
    "source_id": "metrovacesa",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:48:33+00:00",
+   "ultimo_ok": "2027-01-02T14:26:58+00:00",
    "watch_id": "mvc:sevilla"
   },
   {
    "fallos": 0,
    "source_id": "metrovacesa",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:48:40+00:00",
+   "ultimo_ok": "2027-01-02T14:27:04+00:00",
    "watch_id": "mvc:sevilla-links"
   },
   {
    "fallos": 0,
    "source_id": "neinor",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:48:55+00:00",
+   "ultimo_ok": "2027-01-02T14:27:20+00:00",
    "watch_id": "neinor:huelva"
   },
   {
    "fallos": 0,
    "source_id": "neinor",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:48:58+00:00",
+   "ultimo_ok": "2027-01-02T14:27:23+00:00",
    "watch_id": "neinor:huelva-tit"
   },
   {
    "fallos": 0,
    "source_id": "neinor",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:48:54+00:00",
+   "ultimo_ok": "2027-01-02T14:27:19+00:00",
    "watch_id": "neinor:sevilla"
   },
   {
    "fallos": 0,
    "source_id": "neinor",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:48:56+00:00",
+   "ultimo_ok": "2027-01-02T14:27:21+00:00",
    "watch_id": "neinor:sevilla-tit"
   },
   {
    "fallos": 0,
    "source_id": "serprocol",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:49:04+00:00",
+   "ultimo_ok": "2027-01-02T14:27:29+00:00",
    "watch_id": "serprocol:en-curso"
   },
   {
    "fallos": 0,
    "source_id": "serprocol",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:49:06+00:00",
+   "ultimo_ok": "2027-01-02T14:27:30+00:00",
    "watch_id": "serprocol:titulares"
   },
   {
    "fallos": 0,
    "source_id": "sevilla2000",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:49:06+00:00",
+   "ultimo_ok": "2027-01-02T14:27:31+00:00",
    "watch_id": "sev2000:promotores"
   },
   {
    "fallos": 0,
    "source_id": "sevilla2000",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:49:08+00:00",
+   "ultimo_ok": "2027-01-02T14:27:32+00:00",
    "watch_id": "sev2000:titulares"
   },
   {
-   "fallos": 86,
+   "fallos": 87,
    "source_id": "solvia",
    "ultimo_estado": "sin resultados",
    "ultimo_ok": "2026-10-06T14:09:27+00:00",
    "watch_id": "solvia:municipios-alquiler"
   },
   {
-   "fallos": 86,
+   "fallos": 87,
    "source_id": "solvia",
    "ultimo_estado": "sin resultados",
    "ultimo_ok": "2026-10-06T14:09:26+00:00",
@@ -49072,42 +49102,42 @@
    "fallos": 0,
    "source_id": "solvia",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:47:11+00:00",
+   "ultimo_ok": "2027-01-02T14:25:41+00:00",
    "watch_id": "solvia:obra-nueva"
   },
   {
    "fallos": 0,
    "source_id": "urbanz",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:47:03+00:00",
+   "ultimo_ok": "2027-01-02T14:25:33+00:00",
    "watch_id": "urbanz:home"
   },
   {
    "fallos": 0,
    "source_id": "urbanz",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:47:03+00:00",
+   "ultimo_ok": "2027-01-02T14:25:33+00:00",
    "watch_id": "urbanz:sitemap"
   },
   {
    "fallos": 0,
    "source_id": "urbanz",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:47:07+00:00",
+   "ultimo_ok": "2027-01-02T14:25:37+00:00",
    "watch_id": "urbanz:titulares"
   },
   {
    "fallos": 0,
    "source_id": "viacelere",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:48:51+00:00",
+   "ultimo_ok": "2027-01-02T14:27:16+00:00",
    "watch_id": "viacelere:promociones"
   },
   {
    "fallos": 0,
    "source_id": "viacelere",
    "ultimo_estado": "ok",
-   "ultimo_ok": "2027-01-01T15:48:53+00:00",
+   "ultimo_ok": "2027-01-02T14:27:18+00:00",
    "watch_id": "viacelere:sitemap"
   }
  ]
